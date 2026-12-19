@@ -1,4 +1,4 @@
-[subject](https://cdn.intra.42.fr/pdf/pdf/192349/en.subject.pdf)
+[Subject](https://cdn.intra.42.fr/pdf/pdf/192349/en.subject.pdf)
 
 ### Project init
 
@@ -34,3 +34,22 @@ Steps:
     - conf files (etc) will have to be copied inside of the container (during setup)
 4. Build Makefile with make build, make up, make down, make fclean, etc...
 ... (WIP)
+
+### Questions
+
+- Which system to put on the VM
+    - I want the VM to not have UI (just CLI)
+    - This is lighter simpler and more professional
+- How to connect to the VM in ssh
+- How to install everything that needs to be installed
+    - I should make a .sh script for it
+
+### Setup steps
+
+1. Get VirtualBox, make a new VM, get Debian latest (current: Trixie) netinst (gets packages from the internet), and use it. VM settings: 2 core, 4 GB ram, 8 GB disk. Do not choose unattended install.
+2. Boot the VM. Choose install, use default options. Use inception as name, '42.fr' as hostname, your login as user.
+
+#### Details & Questions
+
+- Why Debian -> simplest, lightweight
+- Why no graphical UI -> because there's no need, you're a pro
